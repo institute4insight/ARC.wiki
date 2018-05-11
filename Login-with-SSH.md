@@ -6,4 +6,4 @@ File transfer tools like FileZilla (OSX, Windows, Linux) and WinSCP (Windows)
 Terminal program PuTTY (Windows)...though, the Jupyter Notebook also provides a terminal
 Users may add public keys to their .ssh/authorized_keys file. Do not remove the existing keys that are needed to utilize the client nodes.
 
-Read [Password-less SSH Login]
+Read [[how to setup password-less SSH|Password-less SSH Login]].
