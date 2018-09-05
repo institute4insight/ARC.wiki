@@ -1,4 +1,4 @@
-# Auto FS on Ubunu
+# Auto FS on Ubuntu
 `apt install nfs autofs`
 Add to `/etc/auto.master`
 ```
