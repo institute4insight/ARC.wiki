@@ -1,5 +1,5 @@
 # Auto FS on Ubuntu
-`apt install nfs autofs`
+`apt install nfs; apt install autofs`
 Add to `/etc/auto.master`
 ```
 /home /etc/auto.home
