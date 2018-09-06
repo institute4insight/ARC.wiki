@@ -37,3 +37,6 @@ shadow:         compat nis
 Then restart NIS with `systemctl restart nis`
 
 The following the ports are used: TCP/UDP 944
+
+# Python
+- `apt install python3-pip`
