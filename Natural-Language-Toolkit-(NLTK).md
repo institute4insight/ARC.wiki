@@ -5,7 +5,7 @@ The package should find the data sets automatically.
 **Users must not download NLTK data files into their home directory!**
 
 
-## installation
+# Installation
 
 1. Run `pip2 install nltk` and `pip3 install nltk` as root
 2. Start Python as root, and run
