@@ -4,6 +4,7 @@ The package should find the data sets automatically.
 
 **Users must not download NLTK data files into their home directory!**
 
+NLTK is available on the Hadoop cluster ARC, and the GPU workstations.
 
 # Installation
 
