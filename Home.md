@@ -1,3 +1,9 @@
+# **This wiki is out-dated!**
+Please visit https://github.com/institute4insight/institute4insight.github.io/wiki
+
+***
+
+
 Welcome to the Analytics Research Cluster wiki!
 
 ## How to work on the cluster
